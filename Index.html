@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ali Hassan | Elite Business Portfolio</title>
+  <meta name="description" content="Premium Portfolio von Ali Hassan für Wirtschaft, Business Administration, Operations, Hospitality und internationale Karrierewege." />
+  <style>
+    :root{
+      --bg:#0d1117;
+      --bg-soft:#121826;
+      --surface:rgba(255,255,255,.08);
+      --surface-2:rgba(255,255,255,.05);
+      --line:rgba(255,255,255,.12);
+      --text:#eef2f7;
+      --muted:#b5c0cf;
+      --gold:#d4af6d;
+      --gold-2:#f0d8a0;
+      --blue:#8eb8ff;
+      --shadow:0 30px 80px rgba(0,0,0,.35);
+      --radius-xl:32px;
+      --radius-lg:24px;
+      --radius-md:18px;
+      --max:1240px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family:Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      color:var(--text);
+      background:
+        radial-gradient(circle at 15% 10%, rgba(142,184,255,.12), transparent 24%),
+        radial-gradient(circle at 90% 20%, rgba(212,175,109,.12), transparent 20%),
+        radial-gradient(circle at 60% 80%, rgba(255,255,255,.05), transparent 16%),
+        linear-gradient(180deg, #0b0f14 0%, #0f1520 38%, #111827 100%);
+      overflow-x:hidden;
+    }
+    body::before{
+      content:"";
+      position:fixed;
+      inset:0;
+      pointer-events:none;
+      background:
+        linear-gradient(rgba(255,255,255,.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,.03) 1px, transparent 1px);
+      background-size:40px 40px;
+      mask-image:linear-gradient(180deg, rgba(0,0,0,.35), transparent 85%);
+    }
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;display:block}
+    button{font:inherit}
+    .container{width:min(var(--max), calc(100% - 32px));margin:0 auto}
+    .glass{
+      background:linear-gradient(180deg, rgba(255,255,255,.10), rgba(255,255,255,.05));
+      backdrop-filter:blur(22px);
+      border:1px solid rgba(255,255,255,.12);
+      box-shadow:var(--shadow);
+      position:relative;
+      overflow:hidden;
+    }
+    .glass::after{
+      content:"";
+      position:absolute;inset:0;pointer-events:none;
+      background:linear-gradient(135deg, rgba(255,255,255,.14), transparent 26%, rgba(212,175,109,.08) 72%, transparent 100%);
+    }
+    .nav{
+      position:sticky;top:0;z-index:100;
+      backdrop-filter:blur(18px);
+      background:rgba(10,13,19,.65);
+      border-bottom:1px solid rgba(255,255,255,.08);
+    }
+    .nav-inner{
+      min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:16px;
+    }
+    .brand{display:flex;align-items:center;gap:14px}
+    .brand-mark{
+      width:50px;height:50px;border-radius:16px;display:grid;place-items:center;
+      background:linear-gradient(135deg,#101827,#334155 55%,#d4af6d);
+      color:#fff;font-weight:800;letter-spacing:.08em;box-shadow:0 18px 44px rgba(0,0,0,.35);
+    }
+    .brand-copy strong{
+      display:block;font-size:.82rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-2);
+    }
+    .brand-copy span{display:block;color:var(--muted);font-size:.95rem;margin-top:2px}
+    .nav-links{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:8px}
+    .nav-links a{
+      padding:11px 15px;border-radius:999px;color:#dce5f3;transition:.25s ease;font-size:.95rem;
+    }
+    .nav-links a:hover{transform:translateY(-2px);background:rgba(255,255,255,.08)}
+    .hero{padding:38px 0 16px}
+    .hero-grid{display:grid;grid-template-columns:1.06fr .94fr;gap:24px;align-items:stretch}
+    .hero-copy{border-radius:var(--radius-xl);padding:48px}
+    .eyebrow{
+      display:inline-flex;align-items:center;gap:10px;padding:10px 16px;border-radius:999px;
+      background:rgba(212,175,109,.12);color:var(--gold-2);font-size:.78rem;letter-spacing:.15em;
+      text-transform:uppercase;font-weight:700;margin-bottom:22px;
+    }
+    .eyebrow::before{
+      content:"";width:10px;height:10px;border-radius:999px;
+      background:linear-gradient(135deg,var(--gold),var(--gold-2));
+      box-shadow:0 0 0 5px rgba(212,175,109,.14);
+    }
+    h1,h2,h3,h4{margin:0;line-height:1.03}
+    h1{
+      font-family:Georgia,"Times New Roman",serif;font-size:clamp(3rem,5.5vw,5.8rem);
+      letter-spacing:-.05em;margin-bottom:16px;max-width:10ch;
+    }
+    .gradient{
+      background:linear-gradient(90deg,#ffffff 0%, #b8c7da 36%, #f0d8a0 100%);
+      -webkit-background-clip:text;background-clip:text;color:transparent;
+    }
+    .hero-copy > p{font-size:1.08rem;color:#cad4e2;max-width:62ch;margin:0 0 26px}
+    .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:28px}
+    .btn{
+      min-height:54px;padding:0 20px;border-radius:16px;display:inline-flex;align-items:center;justify-content:center;
+      gap:10px;border:1px solid transparent;font-weight:700;cursor:pointer;transition:.25s ease;
+    }
+    .btn:hover{transform:translateY(-3px)}
+    .btn-primary{
+      color:#10141c;background:linear-gradient(135deg,var(--gold-2),var(--gold));
+      box-shadow:0 18px 40px rgba(212,175,109,.22);
+    }
+    .btn-secondary{color:#eef2f7;background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.12)}
+    .btn-secondary:hover{background:rgba(255,255,255,.1)}
+    .metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .metric{
+      border-radius:22px;padding:18px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08);
+    }
+    .metric small{
+      display:block;color:#f0d8a0;margin-bottom:8px;font-size:.74rem;text-transform:uppercase;letter-spacing:.14em;
+    }
+    .metric strong{font-size:1rem}
+    .hero-visual{border-radius:var(--radius-xl);padding:18px;display:flex;flex-direction:column;gap:18px}
+    .portrait{
+      min-height:590px;border-radius:28px;overflow:hidden;position:relative;border:1px solid rgba(255,255,255,.14);
+      background:linear-gradient(180deg, rgba(15,20,28,.05), rgba(15,20,28,.28)), url('1.png') center top/cover no-repeat;
+    }
+    .portrait::before{
+      content:"";position:absolute;inset:auto 0 0 0;height:46%;background:linear-gradient(180deg, transparent, rgba(10,13,19,.68));
+    }
+    .portrait::after{
+      content:"Executive-ready · Elegant · International";
+      position:absolute;left:18px;bottom:18px;padding:10px 14px;border-radius:999px;font-size:.76rem;
+      letter-spacing:.14em;text-transform:uppercase;background:rgba(255,255,255,.88);color:#10141c;border:1px solid rgba(255,255,255,.25);
+    }
+    .aside{
+      border-radius:24px;padding:24px;background:linear-gradient(135deg, rgba(255,255,255,.12), rgba(255,255,255,.06));
+      color:#eff4fb;border:1px solid rgba(255,255,255,.12);
+    }
+    .aside small{
+      display:block;color:var(--gold-2);font-size:.78rem;text-transform:uppercase;letter-spacing:.14em;margin-bottom:10px;
+    }
+    .thumb-row{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .thumb{
+      border-radius:20px;overflow:hidden;min-height:165px;border:1px solid rgba(255,255,255,.12);
+      position:relative;background:#111827;
+    }
+    .thumb img{width:100%;height:100%;object-fit:cover}
+    .thumb span{
+      position:absolute;left:12px;bottom:12px;padding:8px 12px;border-radius:999px;
+      background:rgba(255,255,255,.88);color:#10141c;font-size:.75rem;font-weight:700;
+    }
+    section{padding:18px 0 30px}
+    .section-head{display:flex;justify-content:space-between;align-items:end;gap:18px;margin-bottom:22px}
+    .section-head h2{
+      font-family:Georgia,"Times New Roman",serif;font-size:clamp(2rem,3vw,3rem);letter-spacing:-.05em;margin-bottom:8px;
+    }
+    .section-head p{margin:0;color:var(--muted);max-width:72ch}
+    .about-grid,.experience-grid,.showcase-grid,.qual-grid,.docs-grid,.contact-grid,.video-grid{
+      display:grid;gap:22px;
+    }
+    .about-grid{grid-template-columns:1.04fr .96fr}
+    .experience-grid{grid-template-columns:repeat(2,1fr)}
+    .showcase-grid{grid-template-columns:1fr .88fr}
+    .qual-grid{grid-template-columns:repeat(3,1fr)}
+    .docs-grid{grid-template-columns:repeat(2,1fr)}
+    .contact-grid{grid-template-columns:1.08fr .92fr}
+    .video-grid{grid-template-columns:1.08fr .92fr}
+    .panel{border-radius:var(--radius-xl);padding:32px}
+    .lead{font-size:1.06rem;color:#d3dcea}
+    .feature-list{display:grid;gap:14px;margin-top:22px}
+    .feature{
+      display:flex;gap:14px;padding:18px;border-radius:22px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);
+    }
+    .feature-dot{
+      width:12px;height:12px;flex:0 0 12px;margin-top:8px;border-radius:999px;background:linear-gradient(135deg,var(--gold),var(--gold-2));
+    }
+    .quote-box{
+      border-radius:var(--radius-xl);padding:34px;min-height:100%;background:linear-gradient(135deg,#121b2a 0%, #1b2638 100%);
+      color:#fff;position:relative;overflow:hidden;box-shadow:var(--shadow);
+    }
+    .quote-box::before{
+      content:"";position:absolute;inset:auto -40px -40px auto;width:180px;height:180px;border-radius:50%;
+      background:radial-gradient(circle, rgba(212,175,109,.26), transparent 70%);
+    }
+    .quote{
+      font-family:Georgia,"Times New Roman",serif;font-size:1.42rem;line-height:1.45;margin-bottom:18px;
+    }
+    .tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+    .tag{
+      padding:10px 14px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.1);color:#f1ead9;font-size:.9rem;
+    }
+    .timeline{display:grid;gap:14px}
+    .item{
+      padding:22px;border-radius:24px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);transition:.25s ease;
+    }
+    .item:hover,.qual-card:hover,.doc-card:hover,.show-main:hover,.show-secondary:hover{transform:translateY(-4px)}
+    .item time{
+      display:inline-block;margin-bottom:10px;color:var(--gold-2);text-transform:uppercase;letter-spacing:.12em;font-size:.76rem;font-weight:700;
+    }
+    .item h3{font-size:1.12rem;margin-bottom:8px}
+    .item p{margin:0;color:var(--muted)}
+    .video-frame{border-radius:30px;padding:18px}
+    .video-shell{
+      aspect-ratio:16/9;border-radius:24px;overflow:hidden;background:#0f1520;position:relative;
+    }
+    .video-shell iframe{width:100%;height:100%;border:0}
+    .video-copy{border-radius:30px;padding:34px}
+    .show-main,.show-secondary{
+      position:relative;overflow:hidden;border-radius:32px;min-height:280px;border:1px solid rgba(255,255,255,.12);box-shadow:var(--shadow);transition:.25s ease;
+    }
+    .show-main{
+      min-height:580px;
+      background:
+        linear-gradient(180deg, rgba(10,13,19,.10), rgba(10,13,19,.62)),
+        url('3.png') center center/cover no-repeat;
+    }
+    .show-main::before{
+      content:"Professionelle Präsenz";position:absolute;top:26px;left:26px;padding:10px 14px;border-radius:999px;
+      background:rgba(255,255,255,.88);color:#10141c;font-size:.76rem;letter-spacing:.12em;text-transform:uppercase;
+    }
+    .show-copy{
+      position:absolute;inset:auto 24px 24px 24px;background:rgba(255,255,255,.12);backdrop-filter:blur(12px);
+      border-radius:24px;padding:22px;border:1px solid rgba(255,255,255,.14);
+    }
+    .show-copy p{margin:8px 0 0;color:#d5ddeb}
+    .show-stack{display:grid;gap:18px}
+    .show-secondary{
+      min-height:281px;
+      background:
+        linear-gradient(180deg, rgba(10,13,19,.12), rgba(10,13,19,.62)),
+        url('2.png') center center/cover no-repeat;
+    }
+    .show-secondary:nth-child(2){
+      background:
+        linear-gradient(180deg, rgba(10,13,19,.35), rgba(10,13,19,.62)),
+        url('1.png') center center/cover no-repeat;
+    }
+    .show-secondary span{
+      position:absolute;left:18px;bottom:18px;padding:10px 14px;border-radius:999px;background:rgba(255,255,255,.88);color:#10141c;font-weight:700;
+    }
+    .qual-card,.doc-card{border-radius:28px;padding:30px;transition:.25s ease}
+    .qual-card small,.doc-card small{
+      display:block;color:var(--gold-2);text-transform:uppercase;letter-spacing:.12em;margin-bottom:10px;font-size:.76rem;
+    }
+    .qual-card strong{display:block;font-size:1.08rem;margin-bottom:10px}
+    .qual-card p,.doc-card p{margin:0;color:var(--muted)}
+    .doc-card h3{
+      font-family:Georgia,"Times New Roman",serif;font-size:1.55rem;margin-bottom:8px;
+    }
+    .doc-card p{margin:0 0 18px}
+    .preview{
+      position:relative;min-height:380px;border-radius:24px;overflow:hidden;border:1px solid rgba(255,255,255,.12);
+      background:linear-gradient(180deg, rgba(255,255,255,.98), rgba(235,240,247,.98));
+    }
+    .preview iframe{
+      width:100%;height:380px;border:0;display:block;background:#fff;pointer-events:none;
+    }
+    .preview-badge{
+      position:absolute;right:14px;bottom:14px;padding:8px 12px;border-radius:999px;background:rgba(16,20,28,.88);
+      color:#fff;font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;
+    }
+    .doc-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+    .contact-panel,.contact-side{border-radius:34px;padding:34px}
+    .contact-panel h2{
+      font-family:Georgia,"Times New Roman",serif;font-size:clamp(2rem,3vw,3.3rem);letter-spacing:-.05em;margin-bottom:12px;
+    }
+    .contact-panel p,.contact-side p{margin:0 0 18px;color:var(--muted)}
+    .contact-list{display:grid;gap:12px;margin-top:18px}
+    .contact-list a,.contact-list div{
+      padding:15px 18px;border-radius:18px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08);color:#e7edf7;
+    }
+    footer{padding:46px 0 60px;text-align:center;color:#95a4b8;font-size:.95rem}
+    .modal{
+      position:fixed;inset:0;display:none;align-items:center;justify-content:center;padding:24px;background:rgba(5,8,13,.74);
+      backdrop-filter:blur(18px);z-index:200;
+    }
+    .modal.open{display:flex}
+    .modal-card{
+      width:min(1180px,100%);height:min(90vh,920px);border-radius:30px;overflow:hidden;background:#fff;
+      box-shadow:0 40px 100px rgba(0,0,0,.45);display:grid;grid-template-rows:auto 1fr;
+    }
+    .modal-head{
+      display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 22px;border-bottom:1px solid rgba(31,36,48,.08);
+      background:linear-gradient(135deg,#f8f3eb 0%,#f3ecdf 100%);
+    }
+    .modal-head h3{
+      font-family:Georgia,"Times New Roman",serif;font-size:1.3rem;color:#111722;
+    }
+    .modal-close{
+      width:46px;height:46px;border-radius:14px;border:0;background:#202630;color:#fff;cursor:pointer;font-size:1.25rem;
+    }
+    .modal iframe{width:100%;height:100%;border:0;background:#fff}
+    .fade-up{opacity:0;transform:translateY(24px);transition:opacity .75s ease, transform .75s ease}
+    .fade-up.visible{opacity:1;transform:translateY(0)}
+    @media (max-width:1100px){
+      .hero-grid,.about-grid,.experience-grid,.showcase-grid,.qual-grid,.docs-grid,.contact-grid,.video-grid,.metrics,.thumb-row{
+        grid-template-columns:1fr;
+      }
+      h1{max-width:none}
+    }
+    @media (max-width:760px){
+      .container{width:min(var(--max), calc(100% - 22px))}
+      .nav-inner{flex-direction:column;align-items:flex-start;padding:14px 0}
+      .hero-copy,.hero-visual,.panel,.quote-box,.video-copy,.contact-panel,.contact-side,.doc-card,.qual-card{padding:22px}
+      .portrait{min-height:400px}
+      .preview,.preview iframe{min-height:300px;height:300px}
+      .modal{padding:12px}
+      .modal-card{height:min(92vh,920px)}
+      .thumb{min-height:220px}
+    }
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <div class="container nav-inner">
+      <div class="brand">
+        <div class="brand-mark">AH</div>
+        <div class="brand-copy">
+          <strong>Elite Business Portfolio</strong>
+          <span>Wirtschaft · Business · Operations · Internationales Profil</span>
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="#about">Profil</a>
+        <a href="#video">Motivationsvideo</a>
+        <a href="#experience">Erfahrung</a>
+        <a href="#showcase">Bilder</a>
+        <a href="#qualifications">Stärken</a>
+        <a href="#documents">Dokumente</a>
+        <a href="#contact">Kontakt</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy glass fade-up">
+        <span class="eyebrow">Elite-Präsentation für Recruiter</span>
+        <h1><span class="gradient">Ali Hassan</span></h1>
+        <p>
+          Ein hochwertiges persönliches Portfolio für Chancen in Wirtschaft, Business Administration,
+          Operations, Hospitality und internationalen Berufsfeldern. Elegant, professionell und auf einen
+          starken ersten Eindruck bei Arbeitgebern ausgelegt.
+        </p>
+
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#documents">Bewerbungsunterlagen ansehen</a>
+          <button class="btn btn-secondary open-modal" data-title="Ali Hassan — Lebenslauf" data-file="Ali cv.pdf">Lebenslauf öffnen</button>
+          <button class="btn btn-secondary open-modal" data-title="Ali Hassan — Anschreiben" data-file="cover_letter_german.pdf">Anschreiben öffnen</button>
+        </div>
+
+        <div class="metrics">
+          <div class="metric">
+            <small>Standort</small>
+            <strong>Casablanca, Marokko</strong>
+          </div>
+          <div class="metric">
+            <small>Zielmarkt</small>
+            <strong>International</strong>
+          </div>
+          <div class="metric">
+            <small>Positionierung</small>
+            <strong>Mixed Professional Profile</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual glass fade-up">
+        <div class="portrait"></div>
+        <div class="aside">
+          <small>Warum wirkt diese Version hochwertig?</small>
+          <p>
+            Dunkles Premium-Design, Glassmorphism, elegante Typografie, starke Bildsprache,
+            eingebettete Dokumentenvorschau und ein klarer Recruiter-Flow machen diese Seite deutlich exklusiver.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    </header>
+
+  <section id="about">
+    <div class="container">
+      <div class="section-head fade-up">
+        <div>
+          <h2>Profil</h2>
+          <p>
+            Die Grundstruktur der ursprünglichen Seite bleibt erhalten, aber Sprache und Design wurden
+            vollständig in eine professionelle Business-Richtung umgebaut.
+          </p>
+        </div>
+      </div>
+
+      <div class="about-grid">
+        <div class="panel glass fade-up">
+          <p class="lead">
+            <strong>Ali Hassan</strong> wird hier als verlässlicher, international orientierter und professionell auftretender
+            Kandidat präsentiert, mit einem Profil, das für Recruiter schnell Vertrauen und Qualität vermittelt.
+          </p>
+
+          <div class="feature-list">
+            <div class="feature">
+              <div class="feature-dot"></div>
+              <div>
+                <strong>Starker erster Eindruck</strong><br>
+                Premium-Design, ruhige Bildsprache und saubere Struktur sorgen sofort für ein hochwertiges Erscheinungsbild.
+              </div>
+            </div>
+            <div class="feature">
+              <div class="feature-dot"></div>
+              <div>
+                <strong>Recruiter-orientierter Aufbau</strong><br>
+                Profil, Stärken, Unterlagen und Kontaktinformationen sind auf schnelle professionelle Bewertung ausgelegt.
+              </div>
+            </div>
+            <div class="feature">
+              <div class="feature-dot"></div>
+              <div>
+                <strong>Vielseitige Positionierung</strong><br>
+                Geeignet für Wirtschaft, Business Administration, Operations, Hospitality und internationale Karrierewege.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="quote-box fade-up">
+          <div class="quote">
+            „Ein starkes professionelles Portfolio zeigt nicht nur Kompetenz, sondern auch Klarheit, Verantwortung und Vertrauen.“
+          </div>
+          <p>
+            Diese Elite-Version ist so gestaltet, dass sie luxuriös, modern und global anschlussfähig wirkt, ohne unpersönlich zu werden.
+          </p>
+          <div class="tags">
+            <span class="tag">Wirtschaft & Management</span>
+            <span class="tag">Professionelles Auftreten</span>
+            <span class="tag">Internationale Mobilität</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="video">
+    <div class="container">
+      <div class="section-head fade-up">
+        <div>
+          <h2>Motivationsvideo</h2>
+          <p>
+            Dieser Bereich bleibt erhalten und wurde mit einem lokal eingebundenen Video für Bewerbungs- und Vorstellungszwecke ergänzt.
+          </p>
+        </div>
+      </div>
+
+      <div class="video-grid">
+        <div class="video-frame glass fade-up">
+          <div class="video-shell">
+            <video controls poster="2.png" style="width:100%;height:100%;object-fit:cover;">
+              <source src="video.mp4" type="video/mp4">
+              Dein Browser unterstützt dieses Videoformat nicht.
+            </video>
+          </div>
+        </div>
+
+        <div class="video-copy glass fade-up">
+          <small style="display:block;color:var(--gold-2);text-transform:uppercase;letter-spacing:.12em;margin-bottom:10px;">Persönliche Wirkung</small>
+          <h3 style="font-family:Georgia,'Times New Roman',serif;font-size:2rem;margin-bottom:14px;">Warum dieser Bereich wichtig ist</h3>
+          <p>
+            Ein Motivationsvideo oder ein passender Karriereclip ergänzt die schriftlichen Unterlagen und stärkt den persönlichen Eindruck.
+            Es zeigt Kommunikationsstärke, Motivation und professionelle Präsenz.
+          </p>
+          <p>
+            Aktuell ist ein lokal eingebundenes Business-Video eingebettet.
+            Später kann dieser Bereich durch dein eigenes Video ersetzt werden.
+          </p>
+          <p style="margin-top:14px;"><strong>Verfügbar für Chancen in Wirtschaft, Business, Operations, Hospitality und internationalen Arbeitsfeldern.</strong></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="container">
+      <div class="section-head fade-up">
+        <div>
+          <h2>Erfahrung & Ausbildung</h2>
+          <p>
+            Die Logik der ursprünglichen Seite bleibt erhalten, aber die Inhalte wurden für ein breiteres professionelles Profil neu formuliert.
+          </p>
+        </div>
+      </div>
+
+      <div class="experience-grid">
+        <div class="panel glass fade-up">
+          <div class="timeline">
+            <div class="item">
+              <time>Berufserfahrung</time>
+              <h3>Business Support und Koordination</h3>
+              <p>Erfahrung in strukturierten Arbeitsumfeldern mit Fokus auf Organisation, Kommunikation, Servicequalität und disziplinierte Umsetzung.</p>
+            </div>
+            <div class="item">
+              <time>Kernstärke</time>
+              <h3>Zuverlässig, ruhig und anpassungsfähig</h3>
+              <p>Passend für professionelle Umfelder, in denen Struktur, Verantwortung und klare Kommunikation entscheidend sind.</p>
+            </div>
+            <div class="item">
+              <time>Karriereziel</time>
+              <h3>Internationale berufsbezogene Chancen</h3>
+              <p>Ein hochwertiger digitaler Auftritt, der in verschiedenen Branchen Aufmerksamkeit erzeugen soll.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel glass fade-up">
+          <div class="timeline">
+            <div class="item">
+              <time>2020 — 2023</time>
+              <h3>Zertifikat in Business Administration</h3>
+              <p>Institut Professionnel de Gestion, Rabat</p>
+            </div>
+            <div class="item">
+              <time>Akademischer Hintergrund</time>
+              <h3>Bachelor in Economics & Management</h3>
+              <p>Université Internationale de Casablanca</p>
+            </div>
+            <div class="item">
+              <time>Positionierung</time>
+              <h3>Modern, elegant und international anschlussfähig</h3>
+              <p>Entwickelt, um bei Arbeitgebern aus Business, Operations, Hospitality und Administration einen stärkeren Eindruck zu hinterlassen.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="showcase">
+    <div class="container">
+      <div class="section-head fade-up">
+        <div>
+          <h2>Bilder & Auftreten</h2>
+          <p>
+            Die Bildbereiche wurden mit deinen drei Fotos ergänzt und in die Premium-Gestaltung integriert.
+          </p>
+        </div>
+      </div>
+
+      <div class="showcase-grid">
+        <div class="show-main fade-up">
+          <div class="show-copy">
+            <strong style="display:block;font-size:1.14rem;">Ruhige Präsenz in professionellen Umfeldern</strong>
+            <p>
+              Die Bildsprache wurde bewusst so eingesetzt, dass das Portfolio exklusiv, gepflegt und glaubwürdig wirkt.
+            </p>
+          </div>
+        </div>
+
+        <div class="show-stack">
+          <div class="show-secondary fade-up">
+            <span>Kommunikation & Sympathie</span>
+          </div>
+          <div class="show-secondary fade-up">
+            <span>Struktur & Professionalität</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="qualifications">
+    <div class="container">
+      <div class="section-head fade-up">
+        <div>
+          <h2>Stärken</h2>
+          <p>
+            Hochwertig dargestellte Kompetenzkarten für Recruiter, die vielseitige, disziplinierte und international einsetzbare Kandidaten suchen.
+          </p>
+        </div>
+      </div>
+
+      <div class="qual-grid">
+        <div class="qual-card glass fade-up">
+          <small>Business-Mindset</small>
+          <strong>Analytisch und menschenorientiert</strong>
+          <p>Kombiniert strukturiertes Denken, Kommunikation und professionelles Auftreten in businessnahen Umfeldern.</p>
+        </div>
+        <div class="qual-card glass fade-up">
+          <small>Arbeitsstil</small>
+          <strong>Zuverlässig, organisiert, teamorientiert</strong>
+          <p>Präsentiert mit Klarheit und Disziplin für Arbeitgeber, die Verantwortung, Beständigkeit und Professionalität schätzen.</p>
+        </div>
+        <div class="qual-card glass fade-up">
+          <small>Internationaler Fokus</small>
+          <strong>Bereit für internationale Chancen</strong>
+          <p>Positioniert als hochwertige persönliche Marke statt als gewöhnliche Standardbewerbung.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="documents">
+    <div class="container">
+      <div class="section-head fade-up">
+        <div>
+          <h2>Lebenslauf & Anschreiben</h2>
+          <p>
+            Eingebettete Vorschau plus große Popup-Ansicht für beide Dokumente – eine der stärksten Premium-Funktionen dieser Website.
+          </p>
+        </div>
+      </div>
+
+      <div class="docs-grid">
+        <article class="doc-card glass fade-up">
+          <small>Lebenslauf</small>
+          <h3>Ali Hassan — Vorschau</h3>
+          <p>Schnelle eingebettete Ansicht für Recruiter plus große Popup-Darstellung ohne die Seite zu verlassen.</p>
+          <div class="preview">
+            <iframe src="Ali cv.pdf#view=FitH"></iframe>
+            <div class="preview-badge">Nur Vorschau</div>
+          </div>
+          <div class="doc-actions">
+            <button class="btn btn-primary open-modal" data-title="Ali Hassan — Lebenslauf" data-file="Ali cv.pdf">Elite-Popup öffnen</button>
+            <a class="btn btn-secondary" href="Ali cv.pdf" download>Lebenslauf herunterladen</a>
+          </div>
+        </article>
+
+        <article class="doc-card glass fade-up">
+          <small>Anschreiben</small>
+          <h3>Ali Hassan — Vorschau</h3>
+          <p>Saubere eingebettete Vorschau mit eigener Popup-Ansicht für ein reibungsloses Recruiter-Erlebnis.</p>
+          <div class="preview">
+            <iframe src="cover_letter_german.pdf#view=FitH"></iframe>
+            <div class="preview-badge">Nur Vorschau</div>
+          </div>
+          <div class="doc-actions">
+            <button class="btn btn-primary open-modal" data-title="Ali Hassan — Anschreiben" data-file="cover_letter_german.pdf">Elite-Popup öffnen</button>
+            <a class="btn btn-secondary" href="cover_letter_german.pdf" download>Anschreiben herunterladen</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container contact-grid">
+      <div class="contact-panel glass fade-up">
+        <h2>Ein Auftritt, der wie eine <span class="gradient">Elite-Bewerbung</span> wirkt.</h2>
+        <p>
+          Statt Informationen nur zu zeigen, führt dieses Portfolio Recruiter gezielt durch Profil, Stärken, Unterlagen und Kontakt.
+          Dadurch wirkt die gesamte Bewerbung kuratiert, professionell und deutlich hochwertiger.
+        </p>
+        <div class="cta-row" style="margin-bottom:0;">
+          <a class="btn btn-primary" href="mailto:ali.hassan.global@outlook.com">Per E-Mail kontaktieren</a>
+          <a class="btn btn-secondary" href="#documents">Unterlagen prüfen</a>
+        </div>
+      </div>
+
+      <div class="contact-side glass fade-up">
+        <h3 style="font-family:Georgia,'Times New Roman',serif;font-size:1.9rem;margin-bottom:12px;">Direkter Kontakt</h3>
+        <p>Verfügbar für Chancen in Wirtschaft, Business, Operations, Hospitality und internationalen Arbeitsumfeldern.</p>
+        <div class="contact-list">
+          <a href="mailto:ali.hassan.global@outlook.com">ali.hassan.global@outlook.com</a>
+          <a href="tel:+4915217649821">+49 1521 764 9821</a>
+          <div>Casablanca, Marokko</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    Elite Business Portfolio — elegant, recruiter-ready und bewusst hochwertig gestaltet.
+  </footer>
+
+  <div class="modal" id="pdfModal" aria-hidden="true">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3 id="modalTitle">Dokumentenvorschau</h3>
+        <button class="modal-close" id="closeModal" aria-label="Schließen">×</button>
+      </div>
+      <iframe id="modalFrame" src=""></iframe>
+    </div>
+  </div>
+
+  <script>
+    const modal = document.getElementById('pdfModal');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalFrame = document.getElementById('modalFrame');
+    const closeModal = document.getElementById('closeModal');
+
+    document.querySelectorAll('.open-modal').forEach(button => {
+      button.addEventListener('click', () => {
+        modalTitle.textContent = button.dataset.title || 'Dokumentenvorschau';
+        modalFrame.src = button.dataset.file + '#view=FitH';
+        modal.classList.add('open');
+        modal.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+      });
+    });
+
+    function shutModal() {
+      modal.classList.remove('open');
+      modal.setAttribute('aria-hidden', 'true');
+      modalFrame.src = '';
+      document.body.style.overflow = '';
+    }
+
+    closeModal.addEventListener('click', shutModal);
+    modal.addEventListener('click', e => {
+      if (e.target === modal) shutModal();
+    });
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && modal.classList.contains('open')) shutModal();
+    });
+
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('visible');
+      });
+    }, {threshold: .12});
+
+    document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
